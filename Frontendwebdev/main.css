@@ -1,0 +1,251 @@
+h1{
+    text-align: center;
+    background-color: crimson;
+    color: black;
+    font-weight: bold;
+
+}
+.main{
+    color: rgb(28, 18, 21);
+    font-family: sans-serif;
+}
+footer{
+    color: rgb(28, 18, 21);
+    background-color: crimson;
+    text-align: center;
+    font-weight: bold;
+}
+.manu{
+    text-align: center;
+ background-color: crimson;
+height: 500px;
+width: 400px;
+}
+.ok{
+
+            width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.Squad{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.us{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+
+.container{
+            width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+  
+    border-radius: 20px;
+}
+#srav{text-align: center;
+    background-color: crimson;
+    width:1000px;
+    height:500px;
+    position: relative;
+
+}
+.par{
+    text-align: center;
+    background-color: crimson;
+    position: relative;
+}
+.aar{
+    text-align: center;
+    background-color: crimson;
+}
+.skil{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+
+}
+.fav{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+
+}
+.hell{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+
+}
+.oop{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+
+}
+.srav{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.cvv{
+            width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.arr{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.var{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+
+.css{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.cut{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.klu{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.puo{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.car{
+        width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+
+.war{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.gmb{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.cpp{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+
+.oar{
+    width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.vya{width: 90%; /* Adjust as needed */
+            max-width: 1200px; /* Max width for larger screens */
+            margin: 10px ; /* Center the container horizontally */
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 20px;
+}
+.sca:hover{
+    background-color:#0000ff;
+    
+
+}
